@@ -1,0 +1,30 @@
+# X1039538408 的 DSH 插件市场
+
+在 DeepSeek Harness 中添加一个自定义索引，按需安装星轨和 Pixel。这里是个人维护的第三方插件源，不是 DSH 官方市场。
+
+## 复制订阅地址
+
+```text
+https://raw.githubusercontent.com/X1039538408/dsh-plugins/main/market.json
+```
+
+1. 在运行 DSH 服务的设备上，打开插件设置，启用「自定义插件索引」并添加上面的完整地址。不同版本入口名称可能不同。
+2. 刷新「发现」，核对作者 `X1039538408` 和包名，再选择需要的插件。订阅本身不会安装插件或静默更新。
+3. 根据提示刷新界面或重启服务。以后在「发现」查看并确认更新。只用这个市场即可，不必重复添加单独的插件源。
+
+## 收录插件
+
+| 插件 | 功能 | 包名 |
+| --- | --- | --- |
+| [星轨 · 推理滑轨 Plus](https://github.com/X1039538408/dsh-codex-effort-slider/releases) | 滚动、点击或拖动滑轨切换供应商、模型和推理等级 | `dsh-codex-effort-slider-plus` |
+| [Pixel · 模型服务、分组与钱包](https://github.com/X1039538408/dsh-pixel-codex-subscription/releases) | 三协议模型接入、模型分组、余额、充值与用量 | `dsh-pixel-codex-subscription` |
+
+**Pixel 双包迁移：** 先停用旧的整个 `dsh-pixel-model-grouping` 包并刷新，确认官方模型菜单恢复，再原位更新主包并刷新。新装只需主包。Pixel 1.0.0 要求 DSH `0.2.2-rc.5`，请勿跳过版本检查。新设备如需使用 Pixel 服务，请在本机配置凭据，不要把密钥提交到 GitHub。
+
+## 更新与排错
+
+- [查看当前版本和固定提交](./market.json) · [查看同步记录](https://github.com/X1039538408/dsh-plugins/actions/workflows/sync.yml)
+- GitHub Actions 计划每小时第 17 分检查两个仓库的独立索引，不是直接抓取最新 Release。调度可能延迟。维护者可在 Actions → Sync DSH market → Run workflow 选择 `main` 立即检查。长期无活动的公开仓库可能需要重新启用定时任务。
+- 来源不可用、包名或提交校验失败时不发布部分结果，保留上一次可用索引。修正源索引后重新运行。星轨仅发布最新条目，本市场会保留之前收录的版本。
+- 未看到插件时，先在 DSH 服务所在设备检查订阅链接能否返回 JSON，并确认已开启自定义索引。安装失败时检查 GitHub 访问与宿主版本；也可从上表的发布页下载正式安装包。
+- 维护者使用 Node.js 24 运行 `npm ci --ignore-scripts`，然后执行 `node --test && node sync.mjs && node verify.mjs`；最后一步使用 DSH 官方解析器检查每一个安装目标。新增插件需要明确审核仓库与包名，修改允许名单和测试。同步不执行插件代码，不需要个人访问令牌。

@@ -1,0 +1,6 @@
+{
+  "name": "dsh-plugins-index",
+  "private": true,
+  "scripts": { "test": "node --test", "verify": "node verify.mjs" },
+  "devDependencies": { "@deepseek-ai/dsh-plugin-market-index": "0.2.2-rc.5" }
+}
