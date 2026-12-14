@@ -65,7 +65,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/X1039538408/dsh-pixel-codex-subscription.git",
-            "commit": "428295b"
+            "commit": "428295bcac83fcc9b417bea716af9c3eb3850663"
           }
         },
         {
@@ -159,7 +159,7 @@
           }
         }
       ],
-      "icon": "https://raw.githubusercontent.com/X1039538408/dsh-pixel-codex-subscription/428295b/icon.svg"
+      "icon": "https://raw.githubusercontent.com/X1039538408/dsh-pixel-codex-subscription/428295bcac83fcc9b417bea716af9c3eb3850663/icon.svg"
     },
     {
       "name": "dsh-moonrail-kimi",
