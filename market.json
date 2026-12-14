@@ -60,12 +60,12 @@
       },
       "versions": [
         {
-          "version": "1.0.8-astra.2",
-          "publishTimestamp": 1797252848,
+          "version": "1.0.8",
+          "publishTimestamp": 1797255897,
           "source": {
             "type": "git",
             "url": "https://github.com/X1039538408/dsh-pixel-codex-subscription.git",
-            "commit": "428295bcac83fcc9b417bea716af9c3eb3850663"
+            "commit": "db33959b98f3ec963654463c0ea35dcf06f4103c"
           }
         },
         {
