@@ -153,10 +153,10 @@
       "icon": "https://raw.githubusercontent.com/X1039538408/dsh-pixel-codex-subscription/d206b96465bb502949d3196fb03e36a4025abd1d/icon.svg"
     },
     {
-      "name": "dsh-kimi-subscription",
+      "name": "dsh-moonrail-kimi",
       "title": {
-        "zh": "Kimi 订阅",
-        "en": "Kimi Subscription"
+        "zh": "月轨 · Kimi 订阅",
+        "en": "Moonrail for Kimi"
       },
       "description": {
         "zh": "连接 Kimi Code 订阅，使用订阅模型、网页搜索和额度查询。DSH 0.3 用户需要 0.3.0-rc.2，不支持 rc.1。",
@@ -175,15 +175,15 @@
           "subscription"
         ]
       },
-      "icon": "https://raw.githubusercontent.com/X1039538408/dsh-kimi-subscription/daa9da51cd7e559cb4f4526401e8d7f89e930c5e/icon-subscription.webp",
+      "icon": "https://raw.githubusercontent.com/X1039538408/dsh-kimi-subscription/e07f539aed100d50236b71496836edb0c4f461be/icon-moonrail.svg",
       "versions": [
         {
-          "version": "1.5.3",
-          "publishTimestamp": 1797241066,
+          "version": "1.0.0",
+          "publishTimestamp": 1797242168,
           "source": {
             "type": "git",
             "url": "https://github.com/X1039538408/dsh-kimi-subscription.git",
-            "commit": "daa9da51cd7e559cb4f4526401e8d7f89e930c5e"
+            "commit": "e07f539aed100d50236b71496836edb0c4f461be"
           }
         }
       ]
