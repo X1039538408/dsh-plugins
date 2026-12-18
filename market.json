@@ -168,8 +168,8 @@
         "en": "Moonrail for Kimi"
       },
       "description": {
-        "zh": "连接 Kimi Code 订阅，使用订阅模型、网页搜索和额度查询。1.0.1 支持 DSH 0.3.0-rc.1 和 rc.2。",
-        "en": "Connect Kimi Code for subscription models, web search and quota. Version 1.0.1 supports DSH 0.3.0-rc.1 and rc.2."
+        "zh": "连接 Kimi Code 订阅，使用订阅模型、网页搜索和额度查询。1.0.2 支持 DSH 0.3.0-rc.1 至 rc.4。",
+        "en": "Connect Kimi Code for subscription models, web search and quota. Version 1.0.2 supports DSH 0.3.0-rc.1 through rc.4."
       },
       "author": "BaronCyrus",
       "homepage": "https://github.com/X1039538408/dsh-kimi-subscription",
@@ -186,6 +186,15 @@
       },
       "icon": "https://raw.githubusercontent.com/X1039538408/dsh-kimi-subscription/e07f539aed100d50236b71496836edb0c4f461be/icon-moonrail.svg",
       "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1797576176,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/X1039538408/dsh-kimi-subscription.git",
+            "commit": "c762ae5dd6cf620edc3443a4fba2c8afdf750204"
+          }
+        },
         {
           "version": "1.0.1",
           "publishTimestamp": 1797243338,
