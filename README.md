@@ -18,6 +18,7 @@ https://raw.githubusercontent.com/X1039538408/dsh-plugins/main/market.json
 | --- | --- | --- |
 | [星轨 · 推理滑轨 Plus](https://github.com/X1039538408/dsh-codex-effort-slider/releases) | 滚动、点击或拖动滑轨切换供应商、模型和推理等级 | `dsh-codex-effort-slider-plus` |
 | [Pixel · 模型服务、分组与钱包](https://github.com/X1039538408/dsh-pixel-codex-subscription/releases) | 三协议模型接入、模型分组、余额、充值与用量 | `dsh-pixel-codex-subscription` |
+| [月轨 · MiniMax 订阅](https://github.com/X1039538408/dsh-minimax-subscription) | MiniMax M Plan 订阅模型、国内/国际多账号切换、额度显示与网页搜索 | `dsh-moonrail-minimax` |
 | [映格 · 分镜导演](https://github.com/X1039538408/dsh-seedance-creative-director/releases) | 从参考图和脚本共创分镜和中文视频提示词，读取本机实时选项并在确认后提交视频生成 | `dsh-seedance-creative-director` |
 
 **Pixel 双包迁移：** 先停用旧的整个 `dsh-pixel-model-grouping` 包并刷新，确认官方模型菜单恢复，再原位更新主包并刷新。新装只需主包。Pixel 1.0.0 要求 DSH `0.2.2-rc.5`，请勿跳过版本检查。新设备如需使用 Pixel 服务，请在本机配置凭据，不要把密钥提交到 GitHub。
