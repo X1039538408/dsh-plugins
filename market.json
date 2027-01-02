@@ -303,8 +303,8 @@
         "en": "Moonrail for MiniMax"
       },
       "description": {
-        "zh": "连接 MiniMax M Plan 订阅，使用订阅模型、国内/国际多账号切换、额度查询和网页搜索。支持 DSH 0.4.0-rc.1、rc.2 和 0.3.0-rc.1 至 rc.5。",
-        "en": "Connect MiniMax M Plan for subscription models, CN/global multi-account switching, quota and web search. Supports DSH 0.4.0-rc.1, rc.2 and 0.3.0-rc.1 through rc.5."
+        "zh": "连接 MiniMax M Plan 订阅，使用订阅模型、国内/国际多账号切换、额度查询和网页搜索。1.1.4 支持 DSH 0.4.0-rc.2、0.4.1-alpha.1/alpha.2 及 0.3.0-rc.1 至 rc.5。",
+        "en": "Connect MiniMax M Plan for subscription models, CN/global multi-account switching, quota and web search. 1.1.4 supports DSH 0.4.0-rc.2, 0.4.1-alpha.1/alpha.2 and 0.3.0-rc.1 through rc.5."
       },
       "author": "X1039538408",
       "homepage": "https://github.com/X1039538408/dsh-minimax-subscription",
@@ -321,8 +321,20 @@
           "quota"
         ]
       },
-      "icon": "https://raw.githubusercontent.com/X1039538408/dsh-minimax-subscription/44ce8e15e13e2b49fd397b6c038d9a3c4208b4d3/icon.svg",
+      "icon": "https://raw.githubusercontent.com/X1039538408/dsh-minimax-subscription/c6818d0e4760bf17d70ebacc452a9112b2976ffb/icon.svg",
       "versions": [
+        {
+          "version": "1.1.4",
+          "publishTimestamp": 1798873110,
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <=0.3.0-rc.5 || 0.4.0-rc.1 || 0.4.0-rc.2 || 0.4.1-alpha.1 || 0.4.1-alpha.2"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/X1039538408/dsh-minimax-subscription.git",
+            "commit": "c6818d0e4760bf17d70ebacc452a9112b2976ffb"
+          }
+        },
         {
           "version": "1.1.3",
           "publishTimestamp": 1798560423,
